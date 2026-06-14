@@ -1,0 +1,17 @@
+# Secrets — never commit (SOUL: secrets never enter any repo)
+.env
+.env.*
+*.key
+*.pem
+secrets/
+
+# AI tool local config / runtime state (machine-local, not shared)
+.claude/settings.local.json
+.claude/*.lock
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
