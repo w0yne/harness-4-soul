@@ -73,8 +73,8 @@ harness 配套的 project-level skills 分两类:**自带**(随 harness 一起�
 
 | skill | 用途 |
 |-------|------|
-| **`aidlc`** | AWS AI-Driven Development Lifecycle(AI-DLC)工作流:结构化的 inception → construction → operations。改编自 AWS 官方开源的 [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows)(原为通用 steering rules),在此整理成 `SKILL.md` 格式供 Claude Code / Codex 等直接加载。通用、无项目硬编码。 |
-| **`gst`** | 跨多 repo workspace 的 git 状态速览:自动发现 parent repo + 被 `.gitignore` 排除的嵌套独立 sub-repo,各自查状态并汇报。通用工具,与 SOUL 解耦。 |
+| **`aidlc`** | AWS AI-Driven Development Lifecycle(AI-DLC)工作流:结构化的 inception → construction → operations。改编自 AWS 官方开源的 [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows)(原为通用 steering rules),在此整理成 `SKILL.md` 格式供 Claude Code / Codex 等直接加载。 |
+| **`gst`** | 跨多 repo workspace 的 git 状态速览:自动发现 parent repo + 被 `.gitignore` 排除的嵌套独立 sub-repo,各自查状态并汇报。 |
 
 **推荐安装(不打包,自行获取最新版):**
 
@@ -168,8 +168,8 @@ sources — the harness points at the source rather than vendoring its code).
 
 | skill | Purpose |
 |-------|---------|
-| **`aidlc`** | AWS AI-Driven Development Lifecycle (AI-DLC) workflow: structured inception → construction → operations. Adapted from AWS's open-source [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) (originally generic steering rules), repackaged here as a `SKILL.md` for Claude Code / Codex to load directly. Generic, no project hardcoding. |
-| **`gst`** | Git-status overview across a multi-repo workspace: auto-discovers the parent repo plus nested independent sub-repos that the parent's `.gitignore` excludes, and reports each. Generic tool, decoupled from SOUL. |
+| **`aidlc`** | AWS AI-Driven Development Lifecycle (AI-DLC) workflow: structured inception → construction → operations. Adapted from AWS's open-source [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) (originally generic steering rules), repackaged here as a `SKILL.md` for Claude Code / Codex to load directly. |
+| **`gst`** | Git-status overview across a multi-repo workspace: auto-discovers the parent repo plus nested independent sub-repos that the parent's `.gitignore` excludes, and reports each. |
 
 **Recommended installs (not vendored — get the latest yourself):**
 
