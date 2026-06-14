@@ -1,7 +1,7 @@
 # `issues/` — GitHub Issue 本地镜像 + Workflow
 
 > Author: Claude Code
-> 注：本文件说明本仓库怎么用 `issues/` 文件夹，以及它与 GitHub Issues 的协同方式（对应 SOUL Section 11）。这套约定从一个真实项目的 GitHub issue 实践蒸馏而来，是「协同中枢 + 跨队契约」那层治理的成文。
+> 注：本文件说明本仓库怎么用 `issues/` 文件夹，以及它与 GitHub Issues 的协同方式（对应 SOUL Section 11）。它把「协同中枢 + 跨队契约」那层治理写成一套可复用的约定。
 
 ## 这个文件夹是什么
 
